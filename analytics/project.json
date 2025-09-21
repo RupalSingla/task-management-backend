@@ -1,0 +1,20 @@
+{
+  "name": "analytics",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "analytics/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/analytics",
+        "tsConfig": "analytics/tsconfig.lib.json",
+        "packageJson": "analytics/package.json",
+        "main": "analytics/src/index.ts",
+        "assets": ["analytics/*.md"]
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "users",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "users/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/users",
+        "tsConfig": "users/tsconfig.lib.json",
+        "packageJson": "users/package.json",
+        "main": "users/src/index.ts",
+        "assets": ["users/*.md"]
+      }
+    }
+  }
+}

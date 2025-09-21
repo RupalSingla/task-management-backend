@@ -1,0 +1,28 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@task-management/analytics": ["analytics/src/index.ts"],
+      "@task-management/auth": ["auth/src/index.ts"],
+      "@task-management/data-access": ["data-access/src/index.ts"],
+      "@task-management/models": ["models/src/index.ts"],
+      "@task-management/tasks": ["tasks/src/index.ts"],
+      "@task-management/users": ["users/src/index.ts"],
+      "@task-management/utils": ["utils/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

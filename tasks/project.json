@@ -1,0 +1,20 @@
+{
+  "name": "tasks",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "tasks/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/tasks",
+        "tsConfig": "tasks/tsconfig.lib.json",
+        "packageJson": "tasks/package.json",
+        "main": "tasks/src/index.ts",
+        "assets": ["tasks/*.md"]
+      }
+    }
+  }
+}
