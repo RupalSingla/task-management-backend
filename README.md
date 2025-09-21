@@ -294,27 +294,5 @@ docker run -p 3000:3000 task-management-api
      task-management-api:prod
    ```
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests for new functionality
-5. Ensure all tests pass
-6. Submit a pull request
 
-## 📝 License
-
-This project is licensed under the MIT License.
-
-## 🆘 Support
-
-For support and questions:
-
-- Check the [Issues](https://github.com/your-repo/issues) page
-- Review the API documentation at `/api/docs`
-- Check the test files for usage examples
-
----
-
-**Happy coding! 🎉**
